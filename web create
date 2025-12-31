@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <body>
+            <img  src="cup.jpg"width="500px"height="500"/>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima labore nisi quam amet, voluptas adipisci maxime? Soluta, delectus voluptates dicta veniam at impedit. Incidunt hic sed pariatur dolor impedit culpa?
+              <button>Click Me</button>
+              <button class="mytestbtn">Green Button</button>  
+            </body>
+    </head>
